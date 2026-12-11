@@ -8,6 +8,24 @@ once a first tagged release is cut.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-11
+
+### Added
+
+- Documentation: a [guide](docs/GUIDE.md) for people using 9-family
+  programs across machines (fingerprints, `authorized-peers`,
+  `known-peers`, what each permission allows in 9sh, 9ramfs and 9vcs,
+  revoking access, moving an identity, troubleshooting), and a
+  [reference](docs/REFERENCE.md) (file locations on Linux and macOS,
+  exact file formats, the key and certificate, TLS, the API, security
+  notes).
+- Release pages, with this CHANGELOG's notes, for every tag.
+
+### Changed
+
+- The README links the docs, says where the files are on macOS, shows
+  the import, and describes the rest of the 9 family.
+
 ## [0.2.0] - 2026-11-22
 
 ### Added
