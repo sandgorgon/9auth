@@ -73,6 +73,18 @@ go test -race ./...
   parsing errors should still be specific (`file:line: ...`) rather
   than opaque, since these are hand-edited files.
 
+## Documentation
+
+- A change people will notice belongs in the docs as well as the
+  CHANGELOG: the [guide](docs/GUIDE.md) for anything a user of 9sh,
+  9ramfs or 9vcs meets (the files, the permissions, an error message),
+  the [reference](docs/REFERENCE.md) for formats, TLS and the API.
+- The guide's table of what each permission allows in each program
+  describes those programs; when one of them changes, update it here.
+- The "The 9 family" section of the README is the same in every
+  9-family repository, between `9-family:start` and `9-family:end`
+  markers. Change it in all of them at once.
+
 ## Reporting issues
 
 Open a GitHub issue with what you expected, what happened instead,
